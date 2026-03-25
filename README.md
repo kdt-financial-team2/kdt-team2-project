@@ -14,6 +14,7 @@ Spring Boot와 AWS 클라우드를 활용하여
 - 김병현 (Backend) - 기술 리더
   - API 설계 및 구현
   - 데이터베이스 설계 및 구현
+
 // 깃허브 프로필 : https://github.com/bhkim-fullstack
 
 - 이원석 (Frontend) - 깃 상태 관리자
