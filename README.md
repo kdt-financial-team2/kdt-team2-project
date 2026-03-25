@@ -14,28 +14,27 @@ Spring Boot와 AWS 클라우드를 활용하여
 - 김병현 (Backend) - 기술 리더
   - API 설계 및 구현
   - 데이터베이스 설계 및 구현
-
-// 깃허브 프로필 : https://github.com/bhkim-fullstack
+  - 깃허브 프로필 : https://github.com/bhkim-fullstack
 
 - 이원석 (Frontend) - 깃 상태 관리자
   - 깃 상태 관리
-// 깃허브 프로필 : https://github.com/wonseok5577
+  - 깃허브 프로필 : https://github.com/wonseok5577
 
 - 이지원 (Frontend) - 프로젝트 매니저
   - UI 개발 및 상태 관리
-// 깃허브 프로필 : https://github.com/jiwon0822
+  - 깃허브 프로필 : https://github.com/jiwon0822
 
 - 권순우 (미정) - (미정)
   - 미정
-// 깃허브 프로필 : 
+  - 깃허브 프로필 : 
 
 - 박지연 (미정) - (미정)
   - 미정
-// 깃허브 프로필 : https://github.com/jyeon64
+  - 깃허브 프로필 : https://github.com/jyeon64
 
 - 임수아 (미정) - (미정)
   - 미정
-// 깃허브 프로필 : https://github.com/lSOOAH
+  - 깃허브 프로필 : https://github.com/lSOOAH
 
 
 ## 🚀 기능
